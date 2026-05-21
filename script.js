@@ -164,6 +164,7 @@ function initNavbar() {
   toggle?.addEventListener('click', () => {
     toggle.classList.toggle('open');
     navLinks.classList.toggle('open');
+    navbar.classList.toggle('menu-open');
   });
 
   // Close on link click (mobile)
@@ -171,6 +172,7 @@ function initNavbar() {
     link.addEventListener('click', () => {
       toggle?.classList.remove('open');
       navLinks?.classList.remove('open');
+      navbar?.classList.remove('menu-open');
     });
   });
 
@@ -401,7 +403,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     const target = document.querySelector(this.getAttribute('href'));
     if (target) {
       e.preventDefault();
-      const navH = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 72;
+      const navH = document.getElementById('navbar')?.offsetHeight || (window.innerWidth <= 768 ? 64 : 72);
       const top = target.getBoundingClientRect().top + window.scrollY - navH;
       window.scrollTo({ top, behavior: 'smooth' });
     }
