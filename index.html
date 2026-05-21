@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vijjana Suribabu – AIML Graduate & Web Developer. Portfolio showcasing projects in ASP.NET, WordPress, Power Automate, and more." />
+  <meta name="keywords" content="Vijjana Suribabu, AIML, Web Developer, Portfolio, ASP.NET, WordPress, Power BI" />
+  <title>Vijjana Suribabu | AIML Graduate & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-logo" id="nav-logo-link">
+      <div class="logo-emblem">
+        <div class="logo-emblem-glow"></div>
+        <span class="logo-emblem-text">VS</span>
+      </div>
+      <span class="logo-brand-text">Vijjana <span class="logo-brand-accent">Suribabu</span></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="theme-toggle" id="theme-toggle" title="Toggle theme">
+      <span class="theme-icon">◑</span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-tag reveal-up">
+        <span class="dot"></span> Available for opportunities
+      </div>
+      <h1 class="hero-name reveal-up">
+        <span class="name-line">Vijjana</span>
+        <span class="name-line accent">Suribabu</span>
+      </h1>
+      <div class="hero-title reveal-up">
+        <span class="title-static">I build things as a </span>
+        <span class="typed-wrapper">
+          <span class="typed" id="typed-text"></span>
+          <span class="typed-cursor">|</span>
+        </span>
+      </div>
+      <p class="hero-bio reveal-up">
+        AIML Graduate with a passion for building intelligent web solutions, automating workflows, and crafting seamless digital experiences. Turning complex problems into elegant, scalable software.
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="resume.pdf" class="btn btn-primary" download="Vijjana_Suribabu_Resume.pdf">
+          <span class="btn-icon">↓</span> Download Resume
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          Let's Connect <span class="btn-arrow">→</span>
+        </a>
+      </div>
+      <div class="hero-stats reveal-up">
+        <div class="stat">
+          <span class="stat-num">15+</span>
+          <span class="stat-label">Skills</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">5</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">2</span>
+          <span class="stat-label">Internships</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-float">
+        <div class="float-card fc1">
+          <div class="fc-icon">⚡</div>
+          <div class="fc-text">Power Automate</div>
+        </div>
+        <div class="float-card fc2">
+          <div class="fc-icon">🤖</div>
+          <div class="fc-text">AIML</div>
+        </div>
+        <div class="float-card fc3">
+          <div class="fc-icon">🌐</div>
+          <div class="fc-text">Web Dev</div>
+        </div>
+        <div class="float-card fc4">
+          <div class="fc-icon">📊</div>
+          <div class="fc-text">Power BI</div>
+        </div>
+        <div class="avatar-ring">
+          <div class="avatar-inner">
+            <div class="avatar-initials">VS</div>
+          </div>
+          <svg class="ring-svg" viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="90" fill="none" stroke="url(#ring-grad)" stroke-width="1.5" stroke-dasharray="8 4" />
+            <defs>
+              <linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#00f5ff"/>
+                <stop offset="100%" stop-color="#a855f7"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">01 / About</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p class="about-lead">
+            I'm a passionate <em>AIML graduate</em> who bridges the gap between artificial intelligence and real-world web applications.
+          </p>
+          <p>
+            My journey started with a deep curiosity about how machines learn — and quickly evolved into building the systems and interfaces that make that intelligence useful. I specialize in creating full-stack web applications, automating business processes, and developing intelligent digital solutions.
+          </p>
+          <p>
+            During my internships, I designed an AI-powered chatbot at <strong>Indian Servers Pvt. Ltd</strong> and honed my web development, automation, and design skills at <strong>Prodigy Group India</strong> — gaining rich experience across both AI and software engineering.
+          </p>
+          <div class="about-passions">
+            <div class="passion-tag">🌐 Web Development</div>
+            <div class="passion-tag">⚙️ Automation</div>
+            <div class="passion-tag">🤖 AI/ML</div>
+            <div class="passion-tag">📱 WordPress</div>
+            <div class="passion-tag">📊 Data Visualization</div>
+            <div class="passion-tag">💡 Software Design</div>
+          </div>
+        </div>
+        <div class="about-cards reveal-right">
+          <div class="info-card">
+            <div class="info-card-icon">🎓</div>
+            <div>
+              <div class="info-card-title">Education</div>
+              <div class="info-card-body">B.Tech CSE (AIML) @ JNTUK<br/><span>CGPA: 7.2/10 (Nov 2021 – May 2025)</span></div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">🏢</div>
+            <div>
+              <div class="info-card-title">Experience</div>
+              <div class="info-card-body">Intern @ Prodigy & Indian Servers<br/><span>Web Dev · WordPress · Machine Learning</span></div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">📍</div>
+            <div>
+              <div class="info-card-title">Location</div>
+              <div class="info-card-body">Andhra Pradesh, India<br/><span>Open to Remote & On-site</span></div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">🎯</div>
+            <div>
+              <div class="info-card-title">Focus</div>
+              <div class="info-card-body">Full-Stack Dev & AI/ML<br/><span>AI-Powered Applications</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">02 / Skills</span>
+        <h2 class="section-title">My Arsenal</h2>
+        <p class="section-sub">Technologies and tools I work with</p>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card reveal-up" data-delay="0">
+          <div class="skill-icon-wrap" style="--clr:#3776ab">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.25.18c.9 0 1.7.07 2.3.2a6.29 6.29 0 0 1 4.7 4.7c.36.9.54 2.1.54 3.65v2.96c0 1.55-.18 2.76-.54 3.66a6.29 6.29 0 0 1-4.7 4.7c-.66.13-1.4.2-2.3.2h-3.35c-.9 0-1.64-.07-2.3-.2a6.29 6.29 0 0 1-4.7-4.7c-.36-.9-.54-2.11-.54-3.66V8.73c0-1.55.18-2.76.54-3.66a6.29 6.29 0 0 1 4.7-4.7c.66-.13 1.4-.2 2.3-.2h3.35zm-2.28 2.22H9.28c-1.25 0-2.18.15-2.8.46a3.9 3.9 0 0 0-2.22 2.22c-.3.62-.46 1.55-.46 2.8v3.1c0 1.25.15 2.18.46 2.8a3.9 3.9 0 0 0 2.22 2.22c.62.3 1.55.46 2.8.46h2.7v-2.07c0-.85.18-1.5.54-1.99.36-.5 1-.74 1.9-.74h2.52v-2.7c0-.86-.15-1.5-.46-1.94-.3-.44-.8-.66-1.48-.66h-3.6V6.16c0-.85-.18-1.5-.54-1.99-.36-.5-1-.74-1.9-.74z"/></svg>
+          </div>
+          <div class="skill-name">Python</div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="90"></div></div>
+          <div class="skill-pct">90%</div>
+        </div>
+
+        <div class="skill-card reveal-up" data-delay="60">
+          <div class="skill-icon-wrap" style="--clr:#a855f7">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="12" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="20" cy="12" r="2"/><line x1="6" y1="12" x2="10" y2="5"/><line x1="6" y1="12" x2="10" y2="12"/><line x1="6" y1="12" x2="10" y2="19"/><line x1="14" y1="5" x2="18" y2="12"/><line x1="14" y1="12" x2="18" y2="12"/><line x1="14" y1="19" x2="18" y2="12"/></svg>
+          </div>
+          <div class="skill-name">Machine Learning / NLP</div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="85"></div></div>
+          <div class="skill-pct">85%</div>
+        </div>
+
+        <div class="skill-card reveal-up" data-delay="120">
+          <div class="skill-icon-wrap" style="--clr:#e44d26">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>
+          </div>
+          <div class="skill-name">HTML</div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="92"></div></div>
+          <div class="skill-pct">92%</div>
+        </div>
+
+        <div class="skill-card reveal-up" data-delay="180">
+          <div class="skill-icon-wrap" style="--clr:#264de4">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg>
+          </div>
+          <div class="skill-name">CSS</div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="88"></div></div>
+          <div class="skill-pct">88%</div>
+        </div>
+
+        <div class="skill-card reveal-up" data-delay="240">
+          <div class="skill-icon-wrap" style="--clr:#f7df1e">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.81-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+          </div>
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="80"></div></div>
+          <div class="skill-pct">80%</div>
+        </div>
+
+        <div class="skill-card reveal-up" data-delay="300">
+          <div class="skill-icon-wrap" style="--clr:#512bd4">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.618 0l-.74 4.239H8.14L7.4 8.48h2.738l-.74 4.238H6.661l-.741 4.239H8.658l-.741 4.239h-2.738L4.439 25.2h2.738L6.436 29.44H3.697l-.741 4.239H0L.741 29.44h2.739l.74-4.239H1.482l.741-4.239h2.738l.741-4.239H2.963L3.704 12.484h2.738l.741-4.238H4.445L5.186 4.007h2.738L8.665 0H11.618z"/></svg>
+          </div>
+          <div class="skill-name">ASP.NET</div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="75"></div></div>
+          <div class="skill-pct">75%</div>
+        </div>
+
+        <div class="skill-card reveal-up" data-delay="360">
+          <div class="skill-icon-wrap" style="--clr:#68217a">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.194 7.543v8.913L12 22.914l10.806-6.458V7.543L12 1.086zm9.593 12.285c-2.715 0-4.951-1.718-4.951-4.49 0-2.79 2.236-4.507 4.951-4.507 1.42 0 2.604.52 3.515 1.36l-1.43 1.438c-.52-.484-1.188-.755-2.085-.755-1.787 0-3.025 1.239-3.025 2.464v.002c0 1.22 1.238 2.455 3.025 2.455.97 0 1.635-.262 2.17-.747l1.429 1.437c-.926.894-2.17 1.344-3.6 1.344zm5.14-1.73a5.48 5.48 0 01-1.086-.55l.903-1.55a4.073 4.073 0 002.157.617c.502 0 .806-.18.806-.479v-.023c0-.32-.26-.47-.924-.66l-.683-.195c-1.13-.322-1.912-.851-1.912-1.934v-.023c0-1.135.921-1.9 2.25-1.9.754 0 1.563.22 2.157.614l-.848 1.582a3.56 3.56 0 00-1.343-.44c-.44 0-.7.192-.7.447v.023c0 .285.227.449.916.647l.683.194c1.195.342 1.922.88 1.922 1.945v.023c.002 1.254-.9 1.946-2.299 1.946-.869 0-1.714-.26-2.999-.864z"/></svg>
+          </div>
+          <div class="skill-name">C#</div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="72"></div></div>
+          <div class="skill-pct">72%</div>
+        </div>
+
+        <div class="skill-card reveal-up" data-delay="420">
+          <div class="skill-icon-wrap" style="--clr:#cc2927">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+          </div>
+          <div class="skill-name">SQL Server & MySQL</div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="78"></div></div>
+          <div class="skill-pct">78%</div>
+        </div>
+
+        <div class="skill-card reveal-up" data-delay="480">
+          <div class="skill-icon-wrap" style="--clr:#21759b">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 6.627-5.373 12-12 12-2.917 0-5.591-.992-7.703-2.641l1.065-1.065c1.824 1.374 4.106 2.196 6.638 2.196C16.298 22.49 21 17.789 21 12c0-1.67-.41-3.246-1.13-4.634l1.599-1.541zM12 2c2.617 0 5.013.985 6.83 2.602l-1.065 1.065C16.151 4.383 14.168 3.51 12 3.51 6.702 3.51 2 8.211 2 13.5c0 1.67.41 3.246 1.13 4.634l-1.599 1.541C.69 17.838.212 16.076.212 14.2.212 7.573 5.585 2 12 2zm0 3.5c3.59 0 6.5 2.91 6.5 6.5 0 1.198-.325 2.32-.893 3.283l-1.085-1.085c.34-.673.528-1.435.528-2.198 0-2.761-2.239-5-5-5a4.99 4.99 0 00-2.198.528l-1.085-1.085A6.462 6.462 0 0112 5.5zm0 2c.924 0 1.792.247 2.539.681L9.18 13.519A4.492 4.492 0 017.5 10.5c0-2.485 2.015-4.5 4.5-4.5zm0 9c-.924 0-1.792-.247-2.539-.681l5.359-5.338a4.492 4.492 0 011.68 3.019A4.5 4.5 0 0112 16.5z"/></svg>
+          </div>
+          <div class="skill-name">WordPress</div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="85"></div></div>
+          <div class="skill-pct">85%</div>
+        </div>
+
+        <div class="skill-card reveal-up" data-delay="540">
+          <div class="skill-icon-wrap" style="--clr:#ff3366">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v2z"/><path d="M12 9v6"/></svg>
+          </div>
+          <div class="skill-name">SplashThat</div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="80"></div></div>
+          <div class="skill-pct">80%</div>
+        </div>
+
+        <div class="skill-card reveal-up" data-delay="600">
+          <div class="skill-icon-wrap" style="--clr:#0066ff">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.374-12-12-12z"/></svg>
+          </div>
+          <div class="skill-name">Power Automate</div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="70"></div></div>
+          <div class="skill-pct">70%</div>
+        </div>
+
+        <div class="skill-card reveal-up" data-delay="660">
+          <div class="skill-icon-wrap" style="--clr:#f2c811">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.81-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+          </div>
+          <div class="skill-name">Power BI</div>
+          <div class="skill-bar"><div class="skill-fill" data-pct="68"></div></div>
+          <div class="skill-pct">68%</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">03 / Projects</span>
+        <h2 class="section-title">Featured Work</h2>
+        <p class="section-sub">Things I've built that I'm proud of</p>
+      </div>
+      <div class="filter-bar reveal-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ai">AI & ML</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="cms">CMS & Tools</button>
+        <button class="filter-btn" data-filter="analytics">Data Analytics</button>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal-up" data-category="ai" data-delay="0">
+          <div class="project-number">01</div>
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">YOLOv8</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">Django</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" title="View Project">↗</a>
+            </div>
+          </div>
+          <h3 class="project-title">Abnormal Event Detection<br/>in Pedestrian Pathways</h3>
+          <p class="project-desc">Developed a Django-based web system utilizing YOLOv8 to identify abnormal activities in live pedestrian video streams. Optimized model inference and achieved over 95% detection accuracy.</p>
+          <ul class="project-features">
+            <li>✓ YOLOv8 Object Detection</li>
+            <li>✓ Django Web Platform</li>
+            <li>✓ Live Stream Analysis</li>
+            <li>✓ 95%+ Detection Accuracy</li>
+          </ul>
+          <div class="project-footer">
+            <span class="project-type">Deep Learning</span>
+            <div class="project-bar"></div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-category="web" data-delay="100">
+          <div class="project-number">02</div>
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-tags">
+              <span class="tag">ASP.NET</span>
+              <span class="tag">C#</span>
+              <span class="tag">SharePoint</span>
+              <span class="tag">HTML/JS</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" title="View Project">↗</a>
+            </div>
+          </div>
+          <h3 class="project-title">Candidate Tracker<br/>Web Application</h3>
+          <p class="project-desc">A full-stack candidate management system for tracking applicants. Implemented complete CRUD operations, robust search and filter functionalities, and secure SharePoint integration.</p>
+          <ul class="project-features">
+            <li>✓ Full CRUD Operations</li>
+            <li>✓ SharePoint Storage</li>
+            <li>✓ Search & Filter Tools</li>
+            <li>✓ Pipeline Management</li>
+          </ul>
+          <div class="project-footer">
+            <span class="project-type">Full-Stack App</span>
+            <div class="project-bar"></div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-category="analytics" data-delay="200">
+          <div class="project-number">03</div>
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-tags">
+              <span class="tag">Power BI</span>
+              <span class="tag">Data Analysis</span>
+              <span class="tag">Visualization</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" title="View Project">↗</a>
+            </div>
+          </div>
+          <h3 class="project-title">Election Results<br/>Power BI Dashboard</h3>
+          <p class="project-desc">Designed an interactive and dynamic Power BI dashboard to visualize the Lok Sabha Election Results, modeling voting margins and party performances with high-fidelity visual representations.</p>
+          <ul class="project-features">
+            <li>✓ Interactive Modeling</li>
+            <li>✓ Election Margin Views</li>
+            <li>✓ Dynamic Filtering</li>
+            <li>✓ High-Fidelity Dashboards</li>
+          </ul>
+          <div class="project-footer">
+            <span class="project-type">Data Analytics</span>
+            <div class="project-bar"></div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-category="cms" data-delay="300">
+          <div class="project-number">04</div>
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-tags">
+              <span class="tag">WordPress</span>
+              <span class="tag">AI Tools</span>
+              <span class="tag">HTML/CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" title="View Project">↗</a>
+            </div>
+          </div>
+          <h3 class="project-title">AI-Powered WordPress<br/>Websites</h3>
+          <p class="project-desc">Developed and customized WordPress websites using AI tools like Antigravity. Designed responsive layouts, added themes/plugins, and optimized content and sections for performance.</p>
+          <ul class="project-features">
+            <li>✓ Responsive Layouts</li>
+            <li>✓ Plugin Customization</li>
+            <li>✓ AI-Powered Content</li>
+            <li>✓ Theme Integration</li>
+          </ul>
+          <div class="project-footer">
+            <span class="project-type">CMS Development</span>
+            <div class="project-bar"></div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-category="cms" data-delay="400">
+          <div class="project-number">05</div>
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-tags">
+              <span class="tag">SplashThat</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">UI Design</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" title="View Project">↗</a>
+            </div>
+          </div>
+          <h3 class="project-title">SplashThat Event<br/>Landing Pages</h3>
+          <p class="project-desc">Created and managed event registration pages and forms on SplashThat. Customized UI templates and styling, and optimized landing pages to enhance brand presence and user experience.</p>
+          <ul class="project-features">
+            <li>✓ Landing Page Design</li>
+            <li>✓ Attendee Workflows</li>
+            <li>✓ Responsive Forms</li>
+            <li>✓ Layout Troubleshooting</li>
+          </ul>
+          <div class="project-footer">
+            <span class="project-type">Event Design</span>
+            <div class="project-bar"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">04 / Experience</span>
+        <h2 class="section-title">Where I've Worked</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <!-- Timeline Item 1 -->
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Software Developer Intern</h3>
+                <div class="timeline-company">Prodigy Group India</div>
+              </div>
+              <div class="timeline-badge">Sep 2025 – Present</div>
+            </div>
+            <p class="timeline-desc">
+              Working on .NET web applications, recruitment management systems, and web automation to deliver high-quality, real-time client projects.
+            </p>
+            <div class="timeline-skills">
+              <div class="work-item">
+                <div class="work-icon">🌐</div>
+                <div>
+                  <div class="work-title">Web & CMS Dev</div>
+                  <div class="work-desc">Developed and customized responsive WordPress websites and SplashThat event pages.</div>
+                </div>
+              </div>
+              <div class="work-item">
+                <div class="work-icon">⚡</div>
+                <div>
+                  <div class="work-title">Process Automation</div>
+                  <div class="work-desc">Built automated SharePoint workflows using Power Automate to streamline operations.</div>
+                </div>
+              </div>
+              <div class="work-item">
+                <div class="work-icon">💻</div>
+                <div>
+                  <div class="work-title">Frontend customization</div>
+                  <div class="work-desc">Customized frontend UI interfaces using HTML, CSS, and modern JavaScript.</div>
+                </div>
+              </div>
+              <div class="work-item">
+                <div class="work-icon">⚙️</div>
+                <div>
+                  <div class="work-title">ASP.NET Systems</div>
+                  <div class="work-desc">Maintained Candidate Trackers and collaborated with team members on live projects.</div>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-tags">
+              <span>ASP.NET</span>
+              <span>WordPress</span>
+              <span>Power Automate</span>
+              <span>SplashThat</span>
+              <span>HTML/CSS/JS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2 -->
+        <div class="timeline-item reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Trainee – Machine Learning</h3>
+                <div class="timeline-company">Indian Servers Pvt. Ltd</div>
+              </div>
+              <div class="timeline-badge">June 2023 – Aug 2023</div>
+            </div>
+            <p class="timeline-desc">
+              Developed specialized NLP and machine learning interfaces, honing skills in text processing, transformer models, and bot deployments.
+            </p>
+            <div class="timeline-skills">
+              <div class="work-item">
+                <div class="work-icon">🤖</div>
+                <div>
+                  <div class="work-title">GPT/BERT Chatbots</div>
+                  <div class="work-desc">Designed a Company Information chatbot and integrated it with a Telegram Bot API.</div>
+                </div>
+              </div>
+              <div class="work-item">
+                <div class="work-icon">🧠</div>
+                <div>
+                  <div class="work-title">NLP Model Fine-Tuning</div>
+                  <div class="work-desc">Strengthened NLP capabilities using Hugging Face transformers and OpenAI APIs.</div>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-tags">
+              <span>NLP</span>
+              <span>GPT / BERT</span>
+              <span>Hugging Face</span>
+              <span>OpenAI API</span>
+              <span>Python</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3 -->
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Bachelor of Technology (B.Tech)</h3>
+                <div class="timeline-company">JNTU Kakinada – Andhra Pradesh</div>
+              </div>
+              <div class="timeline-badge">Nov 2021 – May 2025</div>
+            </div>
+            <p class="timeline-desc">
+              Specialized in Computer Science Engineering with a focus on Artificial Intelligence and Machine Learning (CGPA: 7.2/10).
+            </p>
+            <div class="timeline-skills">
+              <div class="work-item">
+                <div class="work-icon">📹</div>
+                <div>
+                  <div class="work-title">Major Deep Learning Project</div>
+                  <div class="work-desc">Built a YOLOv8 Django pedestrian pathway behavior detector (95%+ accuracy).</div>
+                </div>
+              </div>
+              <div class="work-item">
+                <div class="work-icon">📚</div>
+                <div>
+                  <div class="work-title">Core Academics</div>
+                  <div class="work-desc">Rigorous coursework in Data Structures, SQL/MySQL, Python, and Machine Learning.</div>
+                </div>
+              </div>
+            </div>
+            <div class="timeline-tags">
+              <span>AI & ML</span>
+              <span>Python</span>
+              <span>Django</span>
+              <span>SQL / MySQL</span>
+              <span>Data Analysis</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">05 / Contact</span>
+        <h2 class="section-title">Let's Build Together</h2>
+        <p class="section-sub">Have a project in mind? Let's make it happen.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <p class="contact-lead">I'm currently available for freelance projects, internships, and full-time opportunities. Let's connect and create something remarkable.</p>
+          <div class="contact-links">
+            <a href="mailto:suribabuvijjana8516@gmail.com" class="contact-item">
+              <div class="contact-icon">✉</div>
+              <div>
+                <div class="contact-label">Email</div>
+                <div class="contact-value">suribabuvijjana8516@gmail.com</div>
+              </div>
+            </a>
+            <a href="tel:+919640342123" class="contact-item">
+              <div class="contact-icon">📱</div>
+              <div>
+                <div class="contact-label">Phone</div>
+                <div class="contact-value">+91 96403 42123</div>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/suribabu-vijjana" target="_blank" class="contact-item">
+              <div class="contact-icon">in</div>
+              <div>
+                <div class="contact-label">LinkedIn</div>
+                <div class="contact-value">www.linkedin.com/in/suribabu-vijjana</div>
+              </div>
+            </a>
+            <a href="https://github.com/vijjanasuribabu" target="_blank" class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.374-12-12-12z"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">GitHub</div>
+                <div class="contact-value">github.com/vijjanasuribabu</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message <span class="btn-arrow">→</span>
+            </button>
+            <div class="form-success" id="form-success">
+              ✓ Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="footer-logo" id="footer-logo-link">
+          <div class="logo-emblem">
+            <div class="logo-emblem-glow"></div>
+            <span class="logo-emblem-text">VS</span>
+          </div>
+          <span class="logo-brand-text">Vijjana <span class="logo-brand-accent">Suribabu</span></span>
+        </a>
+        <div class="footer-social">
+          <a href="https://github.com/vijjanasuribabu" target="_blank" class="social-link" title="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.374-12-12-12z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/suribabu-vijjana" target="_blank" class="social-link" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="mailto:suribabuvijjana8516@gmail.com" class="social-link" title="Email">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Vijjana Suribabu. Built with passion & precision.</p>
+        <p class="footer-tagline">AIML Graduate · Web Developer · Builder</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
